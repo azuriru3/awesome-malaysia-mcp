@@ -14,6 +14,7 @@ Last checked: 1 December 2026.
 - [Finance and Bank Negara](#finance-and-bank-negara)
 - [Transport](#transport)
 - [Weather](#weather)
+- [Health](#health)
 - [Prayer times and Islamic calendar](#prayer-times-and-islamic-calendar)
 - [Calendars and public holidays](#calendars-and-public-holidays)
 - [Law, Parliament and elections](#law-parliament-and-elections)
@@ -55,6 +56,10 @@ Last checked: 1 December 2026.
 
 - [zhenkai-dev/weather-by-met](https://github.com/zhenkai-dev/weather-by-met) - Forecasts from MET Malaysia by location and day.
 - [yting27/weather-my-mcp](https://github.com/yting27/weather-my-mcp) - Forecasts, weather warnings, flood water levels and earthquake reports from data.gov.my.
+
+## Health
+
+- [azuriru3/kkm-data-mcp](https://github.com/azuriru3/kkm-data-mcp) - Ministry of Health (KKM) open data: blood donations since 2006, organ donation pledges, a search of about 5,000 public health facilities with nearest-facility lookup, and hospital bed use.
 
 ## Prayer times and Islamic calendar
 
