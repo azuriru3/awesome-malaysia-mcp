@@ -1,10 +1,10 @@
 # Awesome Malaysia MCP
 
-A curated list of [MCP (Model Context Protocol)](https://modelcontextprotocol.io) servers for Malaysian data and services. They let AI assistants such as Claude, ChatGPT, Cursor and Gemini read official open data, prayer times, transit, laws, tax rules and the accounting software Malaysian businesses use.
+A list of [MCP (Model Context Protocol)](https://modelcontextprotocol.io) servers for Malaysian data and services. They let AI assistants such as Claude, ChatGPT, Cursor and Gemini use official open data, prayer times, transit, laws, tax rules and the accounting software Malaysian businesses use. I keep it as a hobby.
 
-Every entry was checked by hand: it is a working MCP server or connector, it serves Malaysian data or services, and its README explains what it does. Unless stated, these are community projects and are not affiliated with the agencies or companies whose data they use.
+I checked every entry by hand. Each one is a working MCP server or connector, gives Malaysian data or services, and has a README that explains what it does. Unless it says otherwise, these are community projects and are not connected to the agencies or companies whose data they use.
 
-**Hosted** means the project offers a public endpoint you can connect to without running anything yourself.
+**Hosted** means there is a public address you can connect to without running anything yourself.
 
 Last checked: 1 December 2026.
 
